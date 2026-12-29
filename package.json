@@ -1,0 +1,11 @@
+{
+  "name": "cin-lens-professional",
+  "version": "4.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test.cjs audit.test.cjs pro.test.cjs smart.test.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

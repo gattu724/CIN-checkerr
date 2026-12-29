@@ -1,0 +1,14 @@
+PASS validation, collapsed diagnostics, correction, undo, similarity
+PASS command search, document extraction, genuine Excel import/export; formula ignored
+PASS custom report preview
+PASS industry lookup and theme
+PASS mobile navigation and no horizontal overflow at 390px
+PASS no uncaught JavaScript errors
+PASS: empty state, practice batch, select all, apply, undo, near-duplicate, log download, stale input, no safe fixes, zero uncaught JavaScript errors.
+
+Global search browser smoke test: Chromium — Excel search, state reference navigation, exact identifier lookup and identity dialog passed; no uncaught JS errors.
+
+Printable report update: 51/51 automated tests passed. Chromium: same-page preview with blocked popups, standalone HTML download, print content/cleanup, filtered report, full 105-record export, sample PDF rendering, no uncaught JS errors. Native OS print dialog not automated.
+
+Latest inline correction browser test: PASS (single fix, bulk apply, same page, revalidation, undo, log download, no uncaught JavaScript errors).
+PASS: empty input, direct editing, check, refreshed counts, apply, undo, no-fix state, shared validator input, no JS errors.

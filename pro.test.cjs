@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),P=require('./pro-core'),E=require('./engine'),W=require('./workbook');
+test('Extract bounded tokens, including missing hyphen',()=>{assert.deepEqual(P.extract('CIN L17110MH1973PLC019786, AAA-1234 or BBB1234; xAAA1234z').map(x=>x.id),['L17110MH1973PLC019786','AAA-1234','BBB1234']);});
+test('Industry division is explicitly approximate',()=>{assert.match(P.industry('62013').level,/not exact/);assert.equal(P.industry('99999').name,'Extraterritorial organisations');assert.equal(P.industry('00000'),null);});
+test('Imported exact labels distinguish source',()=>{const c=P.catalogFrom([['62013','test label']]);assert.equal(P.industry('62013',c).name,'test label');assert.match(P.industry('62013',c).level,/Imported/);});
+test('Age cannot be decoded from LLPIN or invalid CIN',()=>{assert.equal(P.age(E.validate('AAA-1234'),2026),null);assert.equal(P.age(E.validate('L17110MH1973PLC019786'),2026),53);assert.equal(P.age(E.validate('X17110MH1973PLC019786'),2026),null);});
+test('Repairs only safe separator format',()=>{assert.deepEqual(P.repairs(E.batch('AAA1234\nAAA-1234\nX12345ZZ2099BAD12345X')).map(x=>x.corrected),['AAA-1234']);});
+test('Near duplicate detection',()=>{assert.equal(P.similar(E.batch('AAA-1234\nAAA-1235\nAAA-1234\nBBB-1111')).pairs.length,1);});
+test('OOXML archive preserves inline strings, escapes XML',async()=>{const z=W.write([['Identifier'],['AAA-1234'],['=1+1'],['<foo>']]);const a=await W.unzip(z.buffer);const s=a.get('xl/worksheets/sheet1.xml');assert.match(s,/AAA-1234/);assert.match(s,/&lt;foo&gt;/);assert.match(s,/t="inlineStr"/);assert.doesNotMatch(s,/<f>/);});
+test('Corrupt workbook rejected',async()=>{await assert.rejects(W.unzip(new Uint8Array(30).buffer));});
+test('QR matrix dimensions and input restrictions',()=>{const Q=require('./qr');assert.equal(Q.makeQR('AAA-1234').length,25);assert.match(Q.svg('AAA-1234'),/viewBox="0 0 33 33"/);assert.throws(()=>Q.makeQR('<script>'));});

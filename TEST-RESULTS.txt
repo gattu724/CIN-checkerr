@@ -1,0 +1,320 @@
+
+> cin-lens-professional@4.0.0 test
+> node --test test.cjs audit.test.cjs pro.test.cjs smart.test.cjs
+
+TAP version 13
+# Subtest: quoted CSV with commas, escaped quotes and CRLF
+ok 1 - quoted CSV with commas, escaped quotes and CRLF
+  ---
+  duration_ms: 2.733465
+  type: 'test'
+  ...
+# Subtest: malformed CSV rejected
+ok 2 - malformed CSV rejected
+  ---
+  duration_ms: 0.369147
+  type: 'test'
+  ...
+# Subtest: column selection
+ok 3 - column selection
+  ---
+  duration_ms: 0.159811
+  type: 'test'
+  ...
+# Subtest: safe suggestion
+ok 4 - safe suggestion
+  ---
+  duration_ms: 2.346592
+  type: 'test'
+  ...
+# Subtest: batch quality
+ok 5 - batch quality
+  ---
+  duration_ms: 4.501234
+  type: 'test'
+  ...
+# Subtest: reconciliation
+ok 6 - reconciliation
+  ---
+  duration_ms: 0.935022
+  type: 'test'
+  ...
+# Subtest: audit evidence
+ok 7 - audit evidence
+  ---
+  duration_ms: 0.959067
+  type: 'test'
+  ...
+# Subtest: Extract bounded tokens, including missing hyphen
+ok 8 - Extract bounded tokens, including missing hyphen
+  ---
+  duration_ms: 7.508452
+  type: 'test'
+  ...
+# Subtest: Industry division is explicitly approximate
+ok 9 - Industry division is explicitly approximate
+  ---
+  duration_ms: 0.82804
+  type: 'test'
+  ...
+# Subtest: Imported exact labels distinguish source
+ok 10 - Imported exact labels distinguish source
+  ---
+  duration_ms: 1.071698
+  type: 'test'
+  ...
+# Subtest: Age cannot be decoded from LLPIN or invalid CIN
+ok 11 - Age cannot be decoded from LLPIN or invalid CIN
+  ---
+  duration_ms: 2.502016
+  type: 'test'
+  ...
+# Subtest: Repairs only safe separator format
+ok 12 - Repairs only safe separator format
+  ---
+  duration_ms: 2.107881
+  type: 'test'
+  ...
+# Subtest: Near duplicate detection
+ok 13 - Near duplicate detection
+  ---
+  duration_ms: 1.154964
+  type: 'test'
+  ...
+# Subtest: OOXML archive preserves inline strings, escapes XML
+ok 14 - OOXML archive preserves inline strings, escapes XML
+  ---
+  duration_ms: 2.786756
+  type: 'test'
+  ...
+# Subtest: Corrupt workbook rejected
+ok 15 - Corrupt workbook rejected
+  ---
+  duration_ms: 0.92717
+  type: 'test'
+  ...
+# Subtest: QR matrix dimensions and input restrictions
+ok 16 - QR matrix dimensions and input restrictions
+  ---
+  duration_ms: 6.474632
+  type: 'test'
+  ...
+# Subtest: multiple identifier columns, invalid preserved, unrelated ignored
+ok 17 - multiple identifier columns, invalid preserved, unrelated ignored
+  ---
+  duration_ms: 14.474846
+  type: 'test'
+  ...
+# Subtest: multiple sheets and headerless candidates
+ok 18 - multiple sheets and headerless candidates
+  ---
+  duration_ms: 2.989762
+  type: 'test'
+  ...
+# Subtest: title before header
+ok 19 - title before header
+  ---
+  duration_ms: 2.079499
+  type: 'test'
+  ...
+# Subtest: no unrelated values
+ok 20 - no unrelated values
+  ---
+  duration_ms: 1.546133
+  type: 'test'
+  ...
+# Subtest: limit enforced
+ok 21 - limit enforced
+  ---
+  duration_ms: 39.719732
+  type: 'test'
+  ...
+# Subtest: listed
+ok 22 - listed
+  ---
+  duration_ms: 4.907287
+  type: 'test'
+  ...
+# Subtest: private
+ok 23 - private
+  ---
+  duration_ms: 0.41778
+  type: 'test'
+  ...
+# Subtest: OPC
+ok 24 - OPC
+  ---
+  duration_ms: 0.100291
+  type: 'test'
+  ...
+# Subtest: LLP
+ok 25 - LLP
+  ---
+  duration_ms: 0.170307
+  type: 'test'
+  ...
+# Subtest: lowercase
+ok 26 - lowercase
+  ---
+  duration_ms: 0.356788
+  type: 'test'
+  ...
+# Subtest: spaces
+ok 27 - spaces
+  ---
+  duration_ms: 0.134613
+  type: 'test'
+  ...
+# Subtest: future
+ok 28 - future
+  ---
+  duration_ms: 0.288195
+  type: 'test'
+  ...
+# Subtest: state
+ok 29 - state
+  ---
+  duration_ms: 0.380775
+  type: 'test'
+  ...
+# Subtest: type
+ok 30 - type
+  ---
+  duration_ms: 0.409679
+  type: 'test'
+  ...
+# Subtest: listing
+ok 31 - listing
+  ---
+  duration_ms: 0.584272
+  type: 'test'
+  ...
+# Subtest: industry
+ok 32 - industry
+  ---
+  duration_ms: 0.145159
+  type: 'test'
+  ...
+# Subtest: serial
+ok 33 - serial
+  ---
+  duration_ms: 0.243297
+  type: 'test'
+  ...
+# Subtest: missing hyphen
+ok 34 - missing hyphen
+  ---
+  duration_ms: 0.180483
+  type: 'test'
+  ...
+# Subtest: bad LLP
+ok 35 - bad LLP
+  ---
+  duration_ms: 0.107161
+  type: 'test'
+  ...
+# Subtest: empty
+ok 36 - empty
+  ---
+  duration_ms: 0.090596
+  type: 'test'
+  ...
+# Subtest: unicode
+ok 37 - unicode
+  ---
+  duration_ms: 0.227544
+  type: 'test'
+  ...
+# Subtest: short
+ok 38 - short
+  ---
+  duration_ms: 1.289035
+  type: 'test'
+  ...
+# Subtest: decoded
+ok 39 - decoded
+  ---
+  duration_ms: 2.925235
+  type: 'test'
+  ...
+# Subtest: LLP not encoded
+ok 40 - LLP not encoded
+  ---
+  duration_ms: 0.121964
+  type: 'test'
+  ...
+# Subtest: multiple errors
+ok 41 - multiple errors
+  ---
+  duration_ms: 0.118729
+  type: 'test'
+  ...
+# Subtest: lines duplicates
+ok 42 - lines duplicates
+  ---
+  duration_ms: 0.432934
+  type: 'test'
+  ...
+# Subtest: large batch
+ok 43 - large batch
+  ---
+  duration_ms: 99.55353
+  type: 'test'
+  ...
+# Subtest: limit
+ok 44 - limit
+  ---
+  duration_ms: 26.968683
+  type: 'test'
+  ...
+# Subtest: char limit
+ok 45 - char limit
+  ---
+  duration_ms: 0.248244
+  type: 'test'
+  ...
+# Subtest: CSV injection
+ok 46 - CSV injection
+  ---
+  duration_ms: 0.792606
+  type: 'test'
+  ...
+# Subtest: blank lines
+ok 47 - blank lines
+  ---
+  duration_ms: 0.089495
+  type: 'test'
+  ...
+# Subtest: diagnostic state value and positions
+ok 48 - diagnostic state value and positions
+  ---
+  duration_ms: 0.600607
+  type: 'test'
+  ...
+# Subtest: exact malformed digit position
+ok 49 - exact malformed digit position
+  ---
+  duration_ms: 0.206963
+  type: 'test'
+  ...
+# Subtest: short identifier location not assumed
+ok 50 - short identifier location not assumed
+  ---
+  duration_ms: 0.0991
+  type: 'test'
+  ...
+# Subtest: LLP invalid serial position
+ok 51 - LLP invalid serial position
+  ---
+  duration_ms: 1.54385
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 481.653283
